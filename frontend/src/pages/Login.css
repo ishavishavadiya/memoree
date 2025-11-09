@@ -1,0 +1,150 @@
+.login-page {
+  position: relative;
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #1c1463, #120b3d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", sans-serif;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Floating shapes */
+.floating-shapes {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.shape {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.6;
+  animation: float 18s ease-in-out infinite alternate;
+}
+
+.shape1 {
+  width: 280px;
+  height: 280px;
+  background: #a389ff;
+  top: 15%;
+  left: 10%;
+}
+
+.shape2 {
+  width: 220px;
+  height: 220px;
+  background: #ff8bd3;
+  bottom: 15%;
+  right: 15%;
+  animation-delay: 4s;
+}
+
+.shape3 {
+  width: 180px;
+  height: 180px;
+  background: #88e0ff;
+  top: 60%;
+  left: 70%;
+  animation-delay: 8s;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0) translateX(0);
+  }
+  to {
+    transform: translateY(-50px) translateX(40px);
+  }
+}
+
+/* Login card */
+.login-card {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(25px);
+  border-radius: 20px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+  padding: 50px 60px;
+  width: 360px;
+  text-align: center;
+}
+
+.login-card h2 {
+  font-size: 1.9rem;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #b2aaff, #9ee7ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Input fields */
+.input-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+  opacity: 0.9;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.input-group input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Sign In button */
+.login-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 40px;
+  background: linear-gradient(90deg, #ff4da6, #ff3374);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 18px rgba(255, 51, 133, 0.3);
+}
+
+.login-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255, 51, 133, 0.5);
+}
+
+/* Sign up link */
+.signup-text {
+  margin-top: 25px;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+.signup-text a {
+  color: #9ee7ff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}

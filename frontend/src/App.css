@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top left, #a8b6ff 0%, #f0d6ff 40%, #fff 100%);
+  overflow-x: hidden;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.page-background {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #1e1ee9, #181c84, #0d1150);
+  background-attachment: fixed;
+}
